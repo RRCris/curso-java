@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Memoria Corsair 32GB",
+    "price": 375
+  },
+  {
+    "id": 2,
+    "name": "CPU Intel Core i9",
+    "price": 1062
+  },
+  {
+    "id": 3,
+    "name": "Teclado Razer mini 60%",
+    "price": 225
+  },
+  {
+    "id": 4,
+    "name": "Motherboard Gigabyte",
+    "price": 612
+  },
+  {
+    "id": 5,
+    "name": "PlayStation 5 Slim 512GB",
+    "price": 1612
+  },
+  {
+    "id": 6,
+    "name": "Chaqueta Pluma Negra",
+    "price": 112
+  }
+]
